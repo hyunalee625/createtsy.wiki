@@ -2,11 +2,8 @@
 
 1. Host on Heroku (1 day)
 2. Create a new account, login, logout and demo login (2 days)
-    *  Users are able to login, logout and register a new account
-    * Users can utilize the app using a demo login but won’t have full access without 
-    logging in
-    * Users on demo login can browse the site, but won’t have the ability to check out 
-    items added to the cart, like a product, leave a review, or message a seller.
+    * Users are able to login, logout and register a new account
+    * Users can utilize the app using a demo login
 3. Product Listings (2 days)
     * Sellers’ products will be displayed on the main page
     * All users can view products
@@ -16,8 +13,10 @@
     * Logged in users can remove items from the cart
     * Users are required to login before checking out
 5. Reviews (2 days)
-    * Users can view comments and reviews of other users
-    * Users are prompted to login before commenting or reviewing a product
+    * Users can create a review
+    * Users can read reviews of other users
+    * Users can update a review
+    * Users can delete a review
     * The number of reviews is shown for each product
 6. Search (1 days)
     * Users can search items by keyword, shop name, or item name
