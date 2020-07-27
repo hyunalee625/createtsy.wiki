@@ -21,22 +21,22 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/register`
   * `SessionForm`
 
-* `/users/:user_id`
+* `/users/:userId`
   * `ProfileComponent`
 
 * `/products`
   * `ProductIndex`
 
-* `/products/:product_id`
+* `/products/:productId`
   * `ProductComponent`
 
-* `/items/:item_id`
+* `/items/:itemId`
   * `ItemShow`
 
-* `/reviews/:review_id`
+* `/reviews/:reviewId`
   * `ReviewShow`
 
-* `/reviews/:review_id/edit`
+* `/reviews/:reviewId/edit`
   * `ReviewForm`
 
 * `/reviews/new`
