@@ -35,21 +35,21 @@
                 name: "Cute & Delicious Unicorn Macarons",
                 description: "Aesthetically pleasing and mouth watering macarons you must try!",
                 price: 25.00,
-                seller_id: 23
+                reviews_ids: [60, 111]
             },
             46: {
                 id: 46,
                 name: "Customized iPhone Case"
                 description: "Customize your case with your pets face!",
                 price: 45.00,
-                seller_id: 1
+                reviews_id: [1, 5, 3]
             },
             57: {
                 id: 57,
                 name: "Assorted Succulent",
                 description: "A variety of highest quality succulent.",
                 price: 30.00,
-                seller_id: 1              
+                reviews_id: [7, 10, 15]              
             }
         },
 
@@ -58,13 +58,13 @@
                 id: 10,
                 quantity: 2,
                 buyer_id: 23,
-                product_id: 35
+                product_id: [57, 35]
             },
             25: {
                 id: 25,
-                quantity: 2,
+                quantity: 3,
                 buyer_id: 34,
-                product_id: 57
+                product_id: [35, 46, 46]
             },
             7: {
                 id: 7,
@@ -79,6 +79,13 @@
                 id: 60,
                 body: "The macarons were amazing, but some of them were cracked :( .",
                 rating: 4,
+                author_id: 34,
+                product_id: 57
+            },
+            111: {
+                id: 111,
+                body: "Arrived Late, but they were good.",
+                rating: 2,
                 author_id: 23,
                 product_id: 57
             },
