@@ -16,7 +16,7 @@ updated_at | datetime | not null
 Column_name | Type | Constraints
 ---| ---| ---|
 id | integer | not null, primary key
-name | string | not null, indexed, unique
+product_name | string | not null, indexed, unique
 description | text | not null
 price | integer | not null
 created_at | datetime | not null
